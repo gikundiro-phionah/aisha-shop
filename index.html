@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Aisha Shop - Home</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<header>
+  <div class="brand">
+    <div class="brand-logo">
+      <div class="logo-block">
+        <img src="images/logo 1.jfif" alt="Aisha Shop Logo" class="logo-img">
+      </div>
+      <div>
+        <h1>Aisha Shop</h1>
+        <p class="tagline">Premium fashion for modern women</p>
+      </div>
+    </div>
+    <span id="userDisplay" class="user-display"></span>
+    <button class="menu-btn" onclick="toggleMenu()">☰</button>
+  </div>
+
+  <nav id="nav">
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="products.html">Products</a>
+    <a href="gallery.html">Gallery</a>
+    <a href="contact.html">Contact</a>
+    <a href="blog.html">Blog</a>
+    <a href="login.html">Login</a>
+    <button class="cart-btn" onclick="viewCart()">
+      🛒 <span id="cartCount">0</span>
+    </button>
+    <button class="dark-mode-btn" onclick="toggleDarkMode()">Dark Mode</button>
+  </nav>
+</header>
+
+<section class="hero">
+  <div class="hero-content">
+    <h2>Elevate your style with luxury essentials</h2>
+    <p>Discover premium hijabs, footwear, and accessories curated for every occasion.</p>
+    <a class="cta-btn" href="products.html">Shop Collection</a>
+  </div>
+</section>
+
+<section class="slider">
+  <img id="slide" src="images/hijab.jfif">
+</section>
+
+<section class="features">
+  <div class="feature">
+    <h3>Premium Quality</h3>
+    <p>Handpicked fabrics and elegant craftsmanship.</p>
+  </div>
+  <div class="feature">
+    <h3>Fast Delivery</h3>
+    <p>Quick shipping across Rwanda.</p>
+  </div>
+  <div class="feature">
+    <h3>Secure Checkout</h3>
+    <p>Safe payment with instant confirmation.</p>
+  </div>
+</section>
+
+<section class="choose-us">
+  <div class="section-intro">
+    <h2>Why choose us</h2>
+    <p>We deliver quality, value and speed with every order.</p>
+  </div>
+  <div class="choose-grid">
+    <div class="choose-card">
+      <h3>Quality products</h3>
+      <p>Only premium fabrics and trusted brands in every collection.</p>
+    </div>
+    <div class="choose-card">
+      <h3>Affordable prices</h3>
+      <p>Stylish fashion that fits your budget without compromising quality.</p>
+    </div>
+    <div class="choose-card">
+      <h3>Fast delivery</h3>
+      <p>Reliable shipping across Rwanda with fast order processing.</p>
+    </div>
+  </div>
+</section>
+
+<section class="collection-section">
+  <div class="collection-header">
+    <div>
+      <h2>New arrivals</h2>
+      <p>Fresh styles added this week, handpicked for your wardrobe.</p>
+    </div>
+    <div>
+      <h2>Best sellers</h2>
+      <p>Top-rated items loved by our customers.</p>
+    </div>
+  </div>
+  <div class="collection-grid">
+    <div class="collection-card">
+      <img src="images/hijab.jfif" alt="New arrival hijab">
+      <h4>Black Hijab</h4>
+      <p>70000 RWF</p>
+    </div>
+    <div class="collection-card">
+      <img src="images/snakers white1.jfif" alt="New arrival sneakers">
+      <h4>White sneakers</h4>
+      <p>150000 RWF</p>
+    </div>
+    <div class="collection-card">
+      <img src="images/bags.jfif" alt="New arrival bag">
+      <h4>Luxury handbag</h4>
+      <p>120000 RWF</p>
+    </div>
+    <div class="collection-card">
+      <img src="images/black abaya 4.jfif" alt="Best seller hijab">
+      <h4>Classic black hijab</h4>
+      <p>5000 RWF</p>
+    </div>
+  </div>
+</section>
+
+<section class="products">
+
+  <div class="card">
+    <span class="heart" onclick="toggleHeart(this)">♡</span>
+    <img src="images/black abaya 3.jfif">
+    <h3>Classic Black Hijab</h3>
+    <p>5000 RWF</p>
+    <button onclick="addToCart('Classic Black Hijab', 5000)">Add to Cart</button>
+    <button onclick="buyNow('Classic Black Hijab', 5000)">Buy Now</button>
+  </div>
+
+  <div class="card">
+    <span class="heart" onclick="toggleHeart(this)">♡</span>
+    <img src="images/silk abaya.jfif">
+    <h3>Elegant Silk Hijab</h3>
+    <p>7000 RWF</p>
+    <button onclick="addToCart('Elegant Silk Hijab', 7000)">Add to Cart</button>
+    <button onclick="buyNow('Elegant Silk Hijab', 7000)">Buy Now</button>
+  </div>
+
+  <div class="card">
+    <span class="heart" onclick="toggleHeart(this)">♡</span>
+    <img src="images/snakers white1.jfif">
+    <h3>White Casual Sneakers</h3>
+    <p>15000 RWF</p>
+    <button onclick="addToCart('White Sneakers', 15000)">Add to Cart</button>
+    <button onclick="buyNow('White Sneakers', 15000)">Buy Now</button>
+  </div>
+
+  <div class="card">
+    <span class="heart" onclick="toggleHeart(this)">♡</span>
+    <img src="images/bags.jfif">
+    <h3>Luxury Handbag</h3>
+    <p>12000 RWF</p>
+    <button onclick="addToCart('Luxury Handbag', 12000)">Add to Cart</button>
+    <button onclick="buyNow('Luxury Handbag', 12000)">Buy Now</button>
+  </div>
+
+</section>
+
+<section class="testimonials">
+  <div class="testimonial-card">
+    <div class="testimonial-stars">★★★★★</div>
+    <p>“My black hijab arrived quickly and the quality is beautiful. I feel so confident wearing it!”</p>
+    <span>– Amina, Kigali</span>
+  </div>
+  <div class="testimonial-card">
+    <div class="testimonial-stars">★★★★★</div>
+    <p>“The sneakers are comfortable and stylish. Aisha Shop made ordering easy and fast.”</p>
+    <span>– Naomi, Huye</span>
+  </div>
+  <div class="testimonial-card">
+    <div class="testimonial-stars">★★★★★</div>
+    <p>“Great customer service and beautiful handbag design. I love the finishing details.”</p>
+    <span>– Sarah, Musanze</span>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="footer-content">
+    <div class="footer-about">
+      <p><strong>Aisha hijab storeShop</strong></p>
+      <p>Delivering fashion, quality, and fast delivery across Rwanda.</p>
+    </div>
+    <div class="footer-contact">
+      <h4>Contact</h4>
+      <p>Phone: <a href="tel:+250788123456">+250 788 123 456</a></p>
+      <p>Email: <a href="mailto:support@aishashop.rw">support@aishashop.rw</a></p>
+      <p>Address: Kigali, Rwanda</p>
+    </div>
+    <div class="footer-links">
+      <h4>Quick links</h4>
+      <a href="index.html">Home</a>
+      <a href="products.html">Products</a>
+      <a href="gallery.html">Gallery</a>
+      <a href="contact.html">Contact</a>
+    </div>
+    <div class="footer-map">
+      <h4>Online map</h4>
+      <iframe src="https://maps.google.com/maps?q=Kigali,Rwanda&z=15&output=embed" loading="lazy" aria-label="Map to Aisha Shop location"></iframe>
+    </div>
+  </div>
+  <p class="footer-copy">© 2026 Aisha Shop. All rights reserved.</p>
+</footer>
+
+<div id="cartSidebar" class="cart-sidebar">
+  <h2>Your Cart</h2>
+  <ul id="cartItems"></ul>
+  <p id="cartTotal">Total: 0 RWF</p>
+  <button class="checkout-button" onclick="goToCheckout()">Checkout</button>
+  <button class="clear-cart" onclick="clearCart()">Clear Cart</button>
+  <button onclick="closeCart()">Close</button>
+</div>
+
+<script src="js/script.js"></script>
+</body>
+</html>

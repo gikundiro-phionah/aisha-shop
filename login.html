@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Aisha Shop - Login</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<header>
+  <div class="brand">
+    <div class="brand-logo">
+      <div class="logo-block">
+        <img src="images/logo 1.jfif" alt="Aisha Shop Logo" class="logo-img">
+      </div>
+      <div>
+        <h1>Login</h1>
+        <p class="tagline">Welcome back to Aisha Shop</p>
+      </div>
+    </div>
+    <button class="menu-btn" onclick="toggleMenu()">☰</button>
+  </div>
+  <nav id="nav">
+    <a href="index.html">Home</a>
+    <a href="products.html">Products</a>
+    <a href="contact.html">Contact</a>
+    <button class="dark-mode-btn" onclick="toggleDarkMode()">Dark Mode</button>
+  </nav>
+</header>
+
+<section class="hero">
+  <div class="hero-content">
+    <h2>Sign In</h2>
+    <p>Enter your details to access your account.</p>
+  </div>
+</section>
+
+<section class="contact-section">
+  <div class="contact-form">
+    <h3>Login</h3>
+    <input type="text" id="username" placeholder="Enter username">
+    <input type="password" id="password" placeholder="Enter password">
+    <button onclick="login()">Login</button>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="footer-content">
+    <div class="footer-about">
+      <p><strong>Aisha Shop</strong></p>
+      <p>Delivering fashion, quality, and fast delivery across Rwanda.</p>
+    </div>
+    <div class="footer-contact">
+      <h4>Contact</h4>
+      <p>Phone: <a href="tel:+250788123456">+250 788 123 456</a></p>
+      <p>Email: <a href="mailto:support@aishashop.rw">support@aishashop.rw</a></p>
+      <p>Address: Kigali, Rwanda</p>
+    </div>
+    <div class="footer-links">
+      <h4>Quick links</h4>
+      <a href="index.html">Home</a>
+      <a href="products.html">Products</a>
+      <a href="gallery.html">Gallery</a>
+      <a href="contact.html">Contact</a>
+    </div>
+    <div class="footer-map">
+      <h4>Online map</h4>
+      <iframe src="https://maps.google.com/maps?q=Kigali,Rwanda&z=15&output=embed" loading="lazy" aria-label="Map to Aisha Shop location"></iframe>
+    </div>
+  </div>
+  <p class="footer-copy">© 2026 Aisha Shop. All rights reserved.</p>
+</footer>
+
+<script src="js/script.js"></script>
+<script>
+function login() {
+  let user = document.getElementById("username").value;
+  if (user === "") {
+    alert("Enter username");
+    return;
+  }
+  localStorage.setItem("user", user);
+  alert("Welcome " + user);
+  window.location.href = "index.html";
+}
+</script>
+</body>
+</html>
